@@ -1,10 +1,11 @@
 # Concepto de variables en Python
-# Al declarar una variable se reserva un espacio en memoria del ordenado para almacenar el dato.
+# Al declarar una variable se reserva un espacio en memoria del computador para almacenar el dato.
 # La declaracion de variables son de typado dinamico.
 # Existe 3 formas estandar de crear nombres de variables (camelCase, snake_case, PascalCase)
 # Ejemplo camelCase: nombreCompleto,
 # Ejemplo snake_case nombre_completo, --> Recomendado por python
 # Ejemplo PascalCase: NombreCompleto)
+
 import sys
 
 a = "Marcelo"

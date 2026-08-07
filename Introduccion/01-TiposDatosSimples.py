@@ -1,3 +1,4 @@
+#Clase explicativa.
 # Impresion de la informacion en la consola de python
 print("Hola mundo!") 
 
@@ -18,7 +19,7 @@ print("Hola mundo!")
 
 # 2 - Numeros sin Decimales  
 # --> integer (int) 
- 34
+# 34
 
  # 3 - Numero con Decimales
  # --> float (decimals) 
