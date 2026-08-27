@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1,
+    "archivo": "ejercicio_001.ipynb",
+    "titulo": "Ejercicio 001 - Banca"
+  },
+  {
+    "id": 2,
+    "archivo": "ejercicio_002.ipynb",
+    "titulo": "Ejercicio 002 - Logística"
+  },
+  {
+    "id": 3,
+    "archivo": "ejercicio_003.ipynb",
+    "titulo": "Ejercicio 003 - Ecommerce"
+  },
+  {
+    "id": 4,
+    "archivo": "ejercicio_004.ipynb",
+    "titulo": "Ejercicio 004 - Videojuegos"
+  },
+  {
+    "id": 5,
+    "archivo": "ejercicio_005.ipynb",
+    "titulo": "Ejercicio 005 - Salud"
+  },
+  {
+    "id": 6,
+    "archivo": "ejercicio_006.ipynb",
+    "titulo": "Ejercicio 006 - Educacion"
+  },
+  {
+    "id": 7,
+    "archivo": "ejercicio_007.ipynb",
+    "titulo": "Ejercicio 007 - Energia"
+  },
+  {
+    "id": 8,
+    "archivo": "ejercicio_008.ipynb",
+    "titulo": "Ejercicio 008 - Mascotas"
+  },
+  {
+    "id": 9,
+    "archivo": "ejercicio_009.ipynb",
+    "titulo": "Ejercicio 009 - Streaming"
+  },
+  {
+    "id": 10,
+    "archivo": "ejercicio_010.ipynb",
+    "titulo": "Ejercicio 010 - Transporte"
+  },
+  {
+    "id": 11,
+    "archivo": "ejercicio_011.ipynb",
+    "titulo": "Ejercicio 011 - Banca"
+  },
+  {
+    "id": 12,
+    "archivo": "ejercicio_012.ipynb",
+    "titulo": "Ejercicio 012 - Logística"
+  },
+  {
+    "id": 13,
+    "archivo": "ejercicio_013.ipynb",
+    "titulo": "Ejercicio 013 - Ecommerce"
+  },
+  {
+    "id": 14,
+    "archivo": "ejercicio_014.ipynb",
+    "titulo": "Ejercicio 014 - Videojuegos"
+  },
+  {
+    "id": 15,
+    "archivo": "ejercicio_015.ipynb",
+    "titulo": "Ejercicio 015 - Salud"
+  },
+  {
+    "id": 16,
+    "archivo": "ejercicio_016.ipynb",
+    "titulo": "Ejercicio 016 - Educacion"
+  },
+  {
+    "id": 17,
+    "archivo": "ejercicio_017.ipynb",
+    "titulo": "Ejercicio 017 - Energia"
+  },
+  {
+    "id": 18,
+    "archivo": "ejercicio_018.ipynb",
+    "titulo": "Ejercicio 018 - Mascotas"
+  },
+  {
+    "id": 19,
+    "archivo": "ejercicio_019.ipynb",
+    "titulo": "Ejercicio 019 - Streaming"
+  },
+  {
+    "id": 20,
+    "archivo": "ejercicio_020.ipynb",
+    "titulo": "Ejercicio 020 - Transporte"
+  },
+  {
+    "id": 21,
+    "archivo": "ejercicio_021.ipynb",
+    "titulo": "Ejercicio 021 - Banca"
+  },
+  {
+    "id": 22,
+    "archivo": "ejercicio_022.ipynb",
+    "titulo": "Ejercicio 022 - Logística"
+  },
+  {
+    "id": 23,
+    "archivo": "ejercicio_023.ipynb",
+    "titulo": "Ejercicio 023 - Ecommerce"
+  },
+  {
+    "id": 24,
+    "archivo": "ejercicio_024.ipynb",
+    "titulo": "Ejercicio 024 - Videojuegos"
+  },
+  {
+    "id": 25,
+    "archivo": "ejercicio_025.ipynb",
+    "titulo": "Ejercicio 025 - Salud"
+  },
+  {
+    "id": 26,
+    "archivo": "ejercicio_026.ipynb",
+    "titulo": "Ejercicio 026 - Educacion"
+  },
+  {
+    "id": 27,
+    "archivo": "ejercicio_027.ipynb",
+    "titulo": "Ejercicio 027 - Energia"
+  },
+  {
+    "id": 28,
+    "archivo": "ejercicio_028.ipynb",
+    "titulo": "Ejercicio 028 - Mascotas"
+  },
+  {
+    "id": 29,
+    "archivo": "ejercicio_029.ipynb",
+    "titulo": "Ejercicio 029 - Streaming"
+  },
+  {
+    "id": 30,
+    "archivo": "ejercicio_030.ipynb",
+    "titulo": "Ejercicio 030 - Transporte"
+  },
+  {
+    "id": 31,
+    "archivo": "ejercicio_031.ipynb",
+    "titulo": "Ejercicio 031 - Banca"
+  },
+  {
+    "id": 32,
+    "archivo": "ejercicio_032.ipynb",
+    "titulo": "Ejercicio 032 - Logística"
+  },
+  {
+    "id": 33,
+    "archivo": "ejercicio_033.ipynb",
+    "titulo": "Ejercicio 033 - Ecommerce"
+  },
+  {
+    "id": 34,
+    "archivo": "ejercicio_034.ipynb",
+    "titulo": "Ejercicio 034 - Videojuegos"
+  },
+  {
+    "id": 35,
+    "archivo": "ejercicio_035.ipynb",
+    "titulo": "Ejercicio 035 - Salud"
+  },
+  {
+    "id": 36,
+    "archivo": "ejercicio_036.ipynb",
+    "titulo": "Ejercicio 036 - Educacion"
+  },
+  {
+    "id": 37,
+    "archivo": "ejercicio_037.ipynb",
+    "titulo": "Ejercicio 037 - Energia"
+  },
+  {
+    "id": 38,
+    "archivo": "ejercicio_038.ipynb",
+    "titulo": "Ejercicio 038 - Mascotas"
+  },
+  {
+    "id": 39,
+    "archivo": "ejercicio_039.ipynb",
+    "titulo": "Ejercicio 039 - Streaming"
+  },
+  {
+    "id": 40,
+    "archivo": "ejercicio_040.ipynb",
+    "titulo": "Ejercicio 040 - Transporte"
+  },
+  {
+    "id": 41,
+    "archivo": "ejercicio_041.ipynb",
+    "titulo": "Ejercicio 041 - Banca"
+  },
+  {
+    "id": 42,
+    "archivo": "ejercicio_042.ipynb",
+    "titulo": "Ejercicio 042 - Logística"
+  },
+  {
+    "id": 43,
+    "archivo": "ejercicio_043.ipynb",
+    "titulo": "Ejercicio 043 - Ecommerce"
+  },
+  {
+    "id": 44,
+    "archivo": "ejercicio_044.ipynb",
+    "titulo": "Ejercicio 044 - Videojuegos"
+  },
+  {
+    "id": 45,
+    "archivo": "ejercicio_045.ipynb",
+    "titulo": "Ejercicio 045 - Salud"
+  },
+  {
+    "id": 46,
+    "archivo": "ejercicio_046.ipynb",
+    "titulo": "Ejercicio 046 - Educacion"
+  },
+  {
+    "id": 47,
+    "archivo": "ejercicio_047.ipynb",
+    "titulo": "Ejercicio 047 - Energia"
+  },
+  {
+    "id": 48,
+    "archivo": "ejercicio_048.ipynb",
+    "titulo": "Ejercicio 048 - Mascotas"
+  },
+  {
+    "id": 49,
+    "archivo": "ejercicio_049.ipynb",
+    "titulo": "Ejercicio 049 - Streaming"
+  },
+  {
+    "id": 50,
+    "archivo": "ejercicio_050.ipynb",
+    "titulo": "Ejercicio 050 - Transporte"
+  },
+  {
+    "id": 51,
+    "archivo": "ejercicio_051.ipynb",
+    "titulo": "Ejercicio 051 - Banca"
+  },
+  {
+    "id": 52,
+    "archivo": "ejercicio_052.ipynb",
+    "titulo": "Ejercicio 052 - Logística"
+  },
+  {
+    "id": 53,
+    "archivo": "ejercicio_053.ipynb",
+    "titulo": "Ejercicio 053 - Ecommerce"
+  },
+  {
+    "id": 54,
+    "archivo": "ejercicio_054.ipynb",
+    "titulo": "Ejercicio 054 - Videojuegos"
+  },
+  {
+    "id": 55,
+    "archivo": "ejercicio_055.ipynb",
+    "titulo": "Ejercicio 055 - Salud"
+  },
+  {
+    "id": 56,
+    "archivo": "ejercicio_056.ipynb",
+    "titulo": "Ejercicio 056 - Educacion"
+  },
+  {
+    "id": 57,
+    "archivo": "ejercicio_057.ipynb",
+    "titulo": "Ejercicio 057 - Energia"
+  },
+  {
+    "id": 58,
+    "archivo": "ejercicio_058.ipynb",
+    "titulo": "Ejercicio 058 - Mascotas"
+  },
+  {
+    "id": 59,
+    "archivo": "ejercicio_059.ipynb",
+    "titulo": "Ejercicio 059 - Streaming"
+  },
+  {
+    "id": 60,
+    "archivo": "ejercicio_060.ipynb",
+    "titulo": "Ejercicio 060 - Transporte"
+  },
+  {
+    "id": 61,
+    "archivo": "ejercicio_061.ipynb",
+    "titulo": "Ejercicio 061 - Banca"
+  },
+  {
+    "id": 62,
+    "archivo": "ejercicio_062.ipynb",
+    "titulo": "Ejercicio 062 - Logística"
+  },
+  {
+    "id": 63,
+    "archivo": "ejercicio_063.ipynb",
+    "titulo": "Ejercicio 063 - Ecommerce"
+  },
+  {
+    "id": 64,
+    "archivo": "ejercicio_064.ipynb",
+    "titulo": "Ejercicio 064 - Videojuegos"
+  },
+  {
+    "id": 65,
+    "archivo": "ejercicio_065.ipynb",
+    "titulo": "Ejercicio 065 - Salud"
+  },
+  {
+    "id": 66,
+    "archivo": "ejercicio_066.ipynb",
+    "titulo": "Ejercicio 066 - Educacion"
+  },
+  {
+    "id": 67,
+    "archivo": "ejercicio_067.ipynb",
+    "titulo": "Ejercicio 067 - Energia"
+  },
+  {
+    "id": 68,
+    "archivo": "ejercicio_068.ipynb",
+    "titulo": "Ejercicio 068 - Mascotas"
+  },
+  {
+    "id": 69,
+    "archivo": "ejercicio_069.ipynb",
+    "titulo": "Ejercicio 069 - Streaming"
+  },
+  {
+    "id": 70,
+    "archivo": "ejercicio_070.ipynb",
+    "titulo": "Ejercicio 070 - Transporte"
+  },
+  {
+    "id": 71,
+    "archivo": "ejercicio_071.ipynb",
+    "titulo": "Ejercicio 071 - Banca"
+  },
+  {
+    "id": 72,
+    "archivo": "ejercicio_072.ipynb",
+    "titulo": "Ejercicio 072 - Logística"
+  },
+  {
+    "id": 73,
+    "archivo": "ejercicio_073.ipynb",
+    "titulo": "Ejercicio 073 - Ecommerce"
+  },
+  {
+    "id": 74,
+    "archivo": "ejercicio_074.ipynb",
+    "titulo": "Ejercicio 074 - Videojuegos"
+  },
+  {
+    "id": 75,
+    "archivo": "ejercicio_075.ipynb",
+    "titulo": "Ejercicio 075 - Salud"
+  },
+  {
+    "id": 76,
+    "archivo": "ejercicio_076.ipynb",
+    "titulo": "Ejercicio 076 - Educacion"
+  },
+  {
+    "id": 77,
+    "archivo": "ejercicio_077.ipynb",
+    "titulo": "Ejercicio 077 - Energia"
+  },
+  {
+    "id": 78,
+    "archivo": "ejercicio_078.ipynb",
+    "titulo": "Ejercicio 078 - Mascotas"
+  },
+  {
+    "id": 79,
+    "archivo": "ejercicio_079.ipynb",
+    "titulo": "Ejercicio 079 - Streaming"
+  },
+  {
+    "id": 80,
+    "archivo": "ejercicio_080.ipynb",
+    "titulo": "Ejercicio 080 - Transporte"
+  },
+  {
+    "id": 81,
+    "archivo": "ejercicio_081.ipynb",
+    "titulo": "Ejercicio 081 - Banca"
+  },
+  {
+    "id": 82,
+    "archivo": "ejercicio_082.ipynb",
+    "titulo": "Ejercicio 082 - Logística"
+  },
+  {
+    "id": 83,
+    "archivo": "ejercicio_083.ipynb",
+    "titulo": "Ejercicio 083 - Ecommerce"
+  },
+  {
+    "id": 84,
+    "archivo": "ejercicio_084.ipynb",
+    "titulo": "Ejercicio 084 - Videojuegos"
+  },
+  {
+    "id": 85,
+    "archivo": "ejercicio_085.ipynb",
+    "titulo": "Ejercicio 085 - Salud"
+  },
+  {
+    "id": 86,
+    "archivo": "ejercicio_086.ipynb",
+    "titulo": "Ejercicio 086 - Educacion"
+  },
+  {
+    "id": 87,
+    "archivo": "ejercicio_087.ipynb",
+    "titulo": "Ejercicio 087 - Energia"
+  },
+  {
+    "id": 88,
+    "archivo": "ejercicio_088.ipynb",
+    "titulo": "Ejercicio 088 - Mascotas"
+  },
+  {
+    "id": 89,
+    "archivo": "ejercicio_089.ipynb",
+    "titulo": "Ejercicio 089 - Streaming"
+  },
+  {
+    "id": 90,
+    "archivo": "ejercicio_090.ipynb",
+    "titulo": "Ejercicio 090 - Transporte"
+  },
+  {
+    "id": 91,
+    "archivo": "ejercicio_091.ipynb",
+    "titulo": "Ejercicio 091 - Banca"
+  },
+  {
+    "id": 92,
+    "archivo": "ejercicio_092.ipynb",
+    "titulo": "Ejercicio 092 - Logística"
+  },
+  {
+    "id": 93,
+    "archivo": "ejercicio_093.ipynb",
+    "titulo": "Ejercicio 093 - Ecommerce"
+  },
+  {
+    "id": 94,
+    "archivo": "ejercicio_094.ipynb",
+    "titulo": "Ejercicio 094 - Videojuegos"
+  },
+  {
+    "id": 95,
+    "archivo": "ejercicio_095.ipynb",
+    "titulo": "Ejercicio 095 - Salud"
+  },
+  {
+    "id": 96,
+    "archivo": "ejercicio_096.ipynb",
+    "titulo": "Ejercicio 096 - Educacion"
+  },
+  {
+    "id": 97,
+    "archivo": "ejercicio_097.ipynb",
+    "titulo": "Ejercicio 097 - Energia"
+  },
+  {
+    "id": 98,
+    "archivo": "ejercicio_098.ipynb",
+    "titulo": "Ejercicio 098 - Mascotas"
+  },
+  {
+    "id": 99,
+    "archivo": "ejercicio_099.ipynb",
+    "titulo": "Ejercicio 099 - Streaming"
+  },
+  {
+    "id": 100,
+    "archivo": "ejercicio_100.ipynb",
+    "titulo": "Ejercicio 100 - Transporte"
+  }
+]
