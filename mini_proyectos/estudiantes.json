@@ -1,0 +1,153 @@
+[
+    {
+        "tipo": "regular",
+        "id": 1,
+        "nombre": "Ana Maria Lopez",
+        "edad": 15,
+        "grado": 2,
+        "notas": [
+            3.85,
+            4.9,
+            3.88,
+            4.89,
+            4.1,
+            4.5
+        ]
+    },
+    {
+        "tipo": "regular",
+        "id": 2,
+        "nombre": "Carlos Rodriguez",
+        "edad": 16,
+        "grado": 2,
+        "notas": [
+            4.5,
+            3.52,
+            3.38,
+            4.01,
+            3.45,
+            3.78
+        ]
+    },
+    {
+        "tipo": "regular",
+        "id": 3,
+        "nombre": "Maria Fernanda Diaz",
+        "edad": 15,
+        "grado": 2,
+        "notas": [
+            4.7,
+            4.92,
+            4.88,
+            4.67,
+            4.9,
+            4.92
+        ]
+    },
+    {
+        "tipo": "regular",
+        "id": 4,
+        "nombre": "Juan Pablo Perez",
+        "edad": 17,
+        "grado": 2,
+        "notas": [
+            4.1,
+            3.65,
+            3.58,
+            4.7,
+            4.82,
+            4.9
+        ]
+    },
+    {
+        "tipo": "regular",
+        "id": 5,
+        "nombre": "Sofia Martinez",
+        "edad": 15,
+        "grado": 2,
+        "notas": [
+            4.78,
+            4.82,
+            4.8,
+            4.88,
+            4.9,
+            4.92
+        ]
+    },
+    {
+        "tipo": "regular",
+        "id": 6,
+        "nombre": "Luis Alberto Torres",
+        "edad": 16,
+        "grado": 2,
+        "notas": [
+            4.92,
+            4.88,
+            4.95,
+            4.87,
+            4.85,
+            4.9
+        ]
+    },
+    {
+        "tipo": "regular",
+        "id": 7,
+        "nombre": "Diana Carolina Ruiz",
+        "edad": 14,
+        "grado": 2,
+        "notas": [
+            3.55,
+            3.48,
+            3.62,
+            3.78,
+            3.8,
+            3.82
+        ]
+    },
+    {
+        "tipo": "regular",
+        "id": 8,
+        "nombre": "Pedro Jose Garcia",
+        "edad": 17,
+        "grado": 2,
+        "notas": [
+            4.7,
+            4.75,
+            4.72,
+            4.8,
+            4.82,
+            4.85
+        ]
+    },
+    {
+        "tipo": "becado",
+        "id": 9,
+        "nombre": "Valentina Soto",
+        "edad": 15,
+        "grado": 3,
+        "notas": [
+            3.3,
+            4.1,
+            4.5,
+            3.7,
+            3.5,
+            4.3
+        ],
+        "porcentaje_beca": 75
+    },
+    {
+        "tipo": "regular",
+        "id": 10,
+        "nombre": "Marcelo Vasquez Artola",
+        "edad": 30,
+        "grado": 2,
+        "notas": [
+            2.8,
+            3.8,
+            3.1,
+            2.2,
+            2.33,
+            5.0
+        ]
+    }
+]
